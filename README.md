@@ -21,8 +21,7 @@ ENEL 680 (Applied Optimization), University of Calgary, Fall 2026 — Raad Shari
   Planner C (right) cools the concrete at night and coasts. Day's bill: 12.15 CAD vs 7.59 CAD.</em>
 </p>
 
-<!-- PLACEHOLDER: links to add after grading -->
-**Presentation video:** _add link_ · **Report (IEEE format):** _add link_ · **Slides:** _add link_
+
 
 ---
 
