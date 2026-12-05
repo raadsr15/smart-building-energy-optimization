@@ -285,5 +285,4 @@ If this project is useful to you, please cite it (GitHub also shows **Cite this 
 
 Code: [MIT License](LICENSE). Weather data in `data/` remain under CC BY 4.0 (Open-Meteo); pool prices are AESO data.
 
-<!-- PLACEHOLDER: contact -->
-**Contact:** Raad Sharif — _add email or LinkedIn_
+**Contact:** Raad Sharif — [raadsharar7@gmail.com](mailto:raadsharar7@gmail.com)
