@@ -1,0 +1,24 @@
+cff-version: 1.2.0
+message: "If you use this project, please cite it as below."
+title: "Sustainable Smart Building Energy Optimization Using Supervised Machine Learning"
+abstract: >-
+  A virtual Calgary office floor (3R2C thermal model), ten supervised prediction models and three
+  families of optimization (exact mathematical programming, metaheuristics and learning-based
+  optimization), compared in a closed-loop test on August 2025 with real Alberta pool prices.
+authors:
+  - family-names: "Sharif"
+    given-names: "Raad"
+    affiliation: "University of Calgary"
+type: software
+version: "1.0.0"
+date-released: "2026-12-04"
+license: MIT
+repository-code: "https://github.com/raadsr15/smart-building-energy-optimization"
+keywords:
+  - smart buildings
+  - building energy
+  - HVAC optimization
+  - machine learning
+  - mixed-integer linear programming
+  - metaheuristics
+  - reinforcement learning

@@ -1,0 +1,34 @@
+# ---- Python ----
+__pycache__/
+*.pyc
+.venv/
+.ipynb_checkpoints/
+
+# ---- made again by the notebook or the scripts ----
+models/
+results/cache/
+topic38_project/
+topic38_outputs.zip
+
+# ---- not for a public repository ----
+# PDFs of published papers (copyright belongs to the publishers)
+papers/
+# University of Calgary slide templates
+Templates/
+# old versions and planning files
+archive/
+GAME_PLAN.html
+# Windows link shortcuts to the references (the same links are in references/references_IEEE.txt)
+references/links/
+
+# ---- course deliverables ----
+# Kept out until grades are released and the report text is in your own words.
+# To publish them later, delete the two lines below.
+presentation/
+report/
+
+# ---- Office lock files and system files ----
+~$*
+.DS_Store
+Thumbs.db
+desktop.ini
